@@ -2,7 +2,7 @@ How to Upload any file or image to a folder or directory by PHP:
 Full Code is :
 
 ***
-<pre lang="php"><code>
+```html
 <!--
     File Name   : upload_file.php
     Description : Upload any file/image to a folder and show all the images of that folder 
@@ -10,7 +10,7 @@ Full Code is :
 -->
 
 <?php
-if (isset($_POST['submit_file'])) {
+    if (isset($_POST['submit_file'])) {
     $name = $_POST['name'];     //Get User Name
     $directory = "upload/";     //Get directory name
     $file_name = $directory . basename($_FILES["upload_file"]["name"]);
@@ -116,7 +116,7 @@ if (isset($_POST['submit_file'])) {
                 <h2>Show all the images of Upload directory :</h2>
                 <div class="images">
 
-                    <?php
+                    <?php```php
                     $dirname = "upload/";
                     
                     //To show everything of a directory
@@ -135,4 +135,10 @@ if (isset($_POST['submit_file'])) {
             </div>
         </div>
     </body>
-</html></code></pre>
+</html>
+```
+
+***
+And To read more about this code,  please read the tutorial:
+
+[FULL FILE UPLOAD AND VIEWING SYSTEM IN PHP WITH VALIDATION](https://maniruzzaman-akash.blogspot.com/2016/12/full-file-upload-and-viewing-system-in.html)
